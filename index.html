@@ -6,21 +6,21 @@
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
-  <title>Ojaja Cinemas — African Grandeur & Next-Gen Luxury Cinema Booking</title>
-  <meta name="description" content="Experience world-class cinematic luxury at Ojaja Cinemas, African Village, Ife Grand Resort. Dual 4K Laser Projection, Dolby Atmos Sound, seamless Paystack ticket booking & VIP experiences.">
+  <title>Cinema Booking &amp; QR Turnstile — Interactive Demo</title>
+  <meta name="description" content="Interactive luxury cinema booking demo featuring dual 4K laser auditorium selection, real-time seat reservations, checkout flow, and QR gate-pass verification.">
   <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
   <link rel="apple-touch-icon" href="assets/ojaja-official-logo.png">
 
   <!-- OpenGraph & Social Media Meta Tags for WhatsApp, Telegram & Twitter Previews -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Ojaja Cinemas — Luxury Royal Cinema & Booking Portal">
-  <meta property="og:description" content="World-class cinematic experience at African Village, Ife Grand Resort. Christie 4K Dual Laser, Dolby Atmos 7.1, instant Paystack ticketing.">
-  <meta property="og:url" content="https://ojaja-cinemas-omega.vercel.app/">
-  <meta property="og:image" content="https://ojaja-cinemas-omega.vercel.app/assets/ojaja-official-logo.png">
+  <meta property="og:title" content="Cinema Booking &amp; QR Turnstile — Interactive Demo">
+  <meta property="og:description" content="Interactive cinema booking and turnstile QR pass demo built by Amazoe Solutions.">
+  <meta property="og:url" content="https://ojaja-cinemas.olumidenana.workers.dev/">
+  <meta property="og:image" content="https://ojaja-cinemas.olumidenana.workers.dev/assets/ojaja-official-logo.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Ojaja Cinemas — Ife Grand Resort Flagship">
-  <meta name="twitter:description" content="Next-Gen African Cinema Booking with Paystack, Christie 4K Laser & Dolby Atmos sound.">
-  <meta name="twitter:image" content="https://ojaja-cinemas-omega.vercel.app/assets/ojaja-official-logo.png">
+  <meta name="twitter:title" content="Cinema Booking &amp; QR Turnstile — Interactive Demo">
+  <meta name="twitter:description" content="Interactive cinema booking, seat selection, and QR turnstile pass demo.">
+  <meta name="twitter:image" content="https://ojaja-cinemas.olumidenana.workers.dev/assets/ojaja-official-logo.png">
 
   <!-- Exact Fonts matching the Olive Branch School OS Expressive System + Royal Yoruba Grandeur:
        - Fredoka & Nunito: Ultra-bold, friendly, rounded geometric headlines
@@ -794,8 +794,8 @@
        LOCATION GATE MODAL ("Select Cinema Location" from ojaja-cinemas.vercel.app)
        Directly merged so users choose their theater and see real movies playing!
        ========================================================================= -->
-  <div id="location-gate-modal" class="fixed inset-0 z-[100] flex items-center justify-center bg-black/85 backdrop-blur-xl p-4 overflow-y-auto">
-    <div class="relative w-full max-w-4xl rounded-3xl bg-[#0B0F1A] border-2 border-amber-400/40 p-6 sm:p-10 shadow-2xl my-8 text-center animate-fade-in">
+  <div id="location-gate-modal" class="fixed inset-0 z-[100] flex items-start sm:items-center justify-center bg-black/85 backdrop-blur-xl p-4 overflow-y-auto">
+    <div class="relative w-full max-w-4xl max-h-[92vh] overflow-y-auto rounded-3xl bg-[#0B0F1A] border-2 border-amber-400/40 p-6 sm:p-10 shadow-2xl my-auto text-center animate-fade-in">
       
       <!-- Close Button -->
       <button 
@@ -805,16 +805,16 @@
         title="Close"
       >✕</button>
 
-      <!-- Brand Logo -->
-      <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-white p-2 shadow-lg border-2 border-amber-400 flex items-center justify-center">
-        <img src="assets/ojaja-official-logo.png" alt="OJAJA Cinemas" class="w-full h-full object-contain">
+      <!-- Brand Mark -->
+      <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-amber-400/15 shadow-lg border-2 border-amber-400 flex items-center justify-center text-2xl font-headline font-black text-amber-400">
+        🎬
       </div>
 
       <h2 class="font-headline text-3xl sm:text-5xl font-black text-white tracking-tight">
         Select Cinema Location
       </h2>
       <p class="mt-2 text-xs sm:text-sm text-slate-400 max-w-md mx-auto font-body">
-        Choose the OJAJA cinema closest to you to see what’s showing and book your seats with instant Paystack checkout.
+        Interactive cinema booking demo — choose a venue to preview showtimes, seat selection, and QR gate-pass checkout.
       </p>
 
       <!-- Search Location Input -->
@@ -843,12 +843,12 @@
               <span class="px-2 py-0.5 rounded-md bg-amber-400/10 text-amber-400 text-[10px] font-mono font-bold uppercase border border-amber-400/30">FLAGSHIP HUB</span>
               <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
             </div>
-            <h3 class="font-headline text-lg font-black text-white group-hover:text-amber-400 transition-colors">OJAJA Ile-Ife</h3>
-            <p class="text-[11px] text-slate-400 font-body mt-1">African Village @ Ife Grand Resort &amp; Industrial Hub, Ile-Ife, Osun State</p>
+            <h3 class="font-headline text-lg font-black text-white group-hover:text-amber-400 transition-colors">Central Hub (Demo)</h3>
+            <p class="text-[11px] text-slate-400 font-body mt-1">Flagship 4K Laser &amp; VIP Auditorium Venue</p>
           </div>
-          <div class="mt-4 pt-3 border-t border-white/10 flex items-center justify-between text-[10px] font-mono text-amber-300">
-            <span>Red Room (4K Laser) &amp; Blue Room</span>
-            <span>Select →</span>
+          <div class="mt-4 pt-3 border-t border-white/10 flex items-center justify-between gap-3 text-[10px] font-mono text-amber-300">
+            <span class="leading-snug text-left">Red Room (4K) &amp; Blue Room</span>
+            <span class="shrink-0 whitespace-nowrap font-bold">Select →</span>
           </div>
         </button>
 
@@ -863,12 +863,12 @@
               <span class="px-2 py-0.5 rounded-md bg-blue-500/10 text-blue-400 text-[10px] font-mono font-bold uppercase border border-blue-500/30">LEKKI / AJAH</span>
               <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
             </div>
-            <h3 class="font-headline text-lg font-black text-white group-hover:text-amber-400 transition-colors">OJAJA Lagos</h3>
-            <p class="text-[11px] text-slate-400 font-body mt-1">Ojaja Park, Ogombo Road (Off Abraham Adesanya), Ajah, Lagos</p>
+            <h3 class="font-headline text-lg font-black text-white group-hover:text-amber-400 transition-colors">Harbor Mall (Demo)</h3>
+            <p class="text-[11px] text-slate-400 font-body mt-1">Waterfront District Multiplex &amp; Lounge</p>
           </div>
-          <div class="mt-4 pt-3 border-t border-white/10 flex items-center justify-between text-[10px] font-mono text-amber-300">
-            <span>Dolby Atmos Prime &amp; VIP Lounge</span>
-            <span>Select →</span>
+          <div class="mt-4 pt-3 border-t border-white/10 flex items-center justify-between gap-3 text-[10px] font-mono text-amber-300">
+            <span class="leading-snug text-left">Dolby Atmos &amp; VIP Lounge</span>
+            <span class="shrink-0 whitespace-nowrap font-bold">Select →</span>
           </div>
         </button>
 
@@ -883,12 +883,12 @@
               <span class="px-2 py-0.5 rounded-md bg-purple-500/10 text-purple-400 text-[10px] font-mono font-bold uppercase border border-purple-500/30">ALAGBAKA / FUTA</span>
               <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
             </div>
-            <h3 class="font-headline text-lg font-black text-white group-hover:text-amber-400 transition-colors">OJAJA Akure</h3>
-            <p class="text-[11px] text-slate-400 font-body mt-1">Ojaja Park, Alagbaka, Akure, Ondo State</p>
+            <h3 class="font-headline text-lg font-black text-white group-hover:text-amber-400 transition-colors">Westgate Park (Demo)</h3>
+            <p class="text-[11px] text-slate-400 font-body mt-1">Family Screens &amp; Concessions Hub</p>
           </div>
-          <div class="mt-4 pt-3 border-t border-white/10 flex items-center justify-between text-[10px] font-mono text-amber-300">
-            <span>Christie 4K Screen &amp; Hall 2</span>
-            <span>Select →</span>
+          <div class="mt-4 pt-3 border-t border-white/10 flex items-center justify-between gap-3 text-[10px] font-mono text-amber-300">
+            <span class="leading-snug text-left">Christie 4K &amp; Hall 2</span>
+            <span class="shrink-0 whitespace-nowrap font-bold">Select →</span>
           </div>
         </button>
 
@@ -903,12 +903,12 @@
               <span class="px-2 py-0.5 rounded-md bg-emerald-500/10 text-emerald-400 text-[10px] font-mono font-bold uppercase border border-emerald-500/30">ADIRE HUB</span>
               <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
             </div>
-            <h3 class="font-headline text-lg font-black text-white group-hover:text-amber-400 transition-colors">OJAJA Ado-Ekiti</h3>
-            <p class="text-[11px] text-slate-400 font-body mt-1">Beside Adire Hub, Ado Road, Ado-Ekiti, Ekiti State</p>
+            <h3 class="font-headline text-lg font-black text-white group-hover:text-amber-400 transition-colors">Eastside Arena (Demo)</h3>
+            <p class="text-[11px] text-slate-400 font-body mt-1">Boutique Executive Cinema Experience</p>
           </div>
-          <div class="mt-4 pt-3 border-t border-white/10 flex items-center justify-between text-[10px] font-mono text-amber-300">
-            <span>Executive Screens 1 &amp; 2</span>
-            <span>Select →</span>
+          <div class="mt-4 pt-3 border-t border-white/10 flex items-center justify-between gap-3 text-[10px] font-mono text-amber-300">
+            <span class="leading-snug text-left">Executive Screens 1 &amp; 2</span>
+            <span class="shrink-0 whitespace-nowrap font-bold">Select →</span>
           </div>
         </button>
 
@@ -923,12 +923,12 @@
               <span class="px-2 py-0.5 rounded-md bg-rose-500/10 text-rose-400 text-[10px] font-mono font-bold uppercase border border-rose-500/30">GARDEN CITY</span>
               <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
             </div>
-            <h3 class="font-headline text-lg font-black text-white group-hover:text-amber-400 transition-colors">OJAJA Port Harcourt</h3>
-            <p class="text-[11px] text-slate-400 font-body mt-1">Abekoko, Port Harcourt, Rivers State</p>
+            <h3 class="font-headline text-lg font-black text-white group-hover:text-amber-400 transition-colors">Garden Plaza (Demo)</h3>
+            <p class="text-[11px] text-slate-400 font-body mt-1">Premium Action &amp; Atmos Hall</p>
           </div>
-          <div class="mt-4 pt-3 border-t border-white/10 flex items-center justify-between text-[10px] font-mono text-amber-300">
-            <span>Atmos Hall 1 &amp; Action Screen</span>
-            <span>Select →</span>
+          <div class="mt-4 pt-3 border-t border-white/10 flex items-center justify-between gap-3 text-[10px] font-mono text-amber-300">
+            <span class="leading-snug text-left">Atmos Hall 1 &amp; Action Screen</span>
+            <span class="shrink-0 whitespace-nowrap font-bold">Select →</span>
           </div>
         </button>
 
